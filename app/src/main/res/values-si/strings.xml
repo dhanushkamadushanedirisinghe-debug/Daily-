@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">Trend Factory</string>
+    <string name="app_tagline">සෑම දිනකම අලුත් වීඩියෝ හදන්න</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_create">හදන්න</string>
+    <string name="tab_preview">බලන්න</string>
+    <string name="tab_script">පිටපත</string>
+    <string name="tab_trends">ට්‍රෙන්ඩ්</string>
+
+    <!-- Create Tab -->
+    <string name="studio_badge">දෛනික ස්ටුඩියෝ</string>
+    <string name="section_video_settings">වීඩියෝ සැකසුම්</string>
+    <string name="label_category">වර්ගය</string>
+    <string name="label_duration">කාලය</string>
+    <string name="label_language">භාෂාව</string>
+    <string name="label_topic">වීඩියෝ මාතෘකාව</string>
+    <string name="hint_topic">මාතෘකාවක් ටයිප් කරන්න හෝ අහඹු අදහසක් ගන්න</string>
+    <string name="label_animation_style">ඇනිමේෂන් විලාසය</string>
+    <string name="label_video_size">වීඩියෝ ප්‍රමාණය / ප්ලැට්ෆෝමය</string>
+    <string name="label_voiceover_host">හඬකැවීමේ චරිතය</string>
+    <string name="voiceover_friendly_boy">මිත්‍රශීලී පිරිමි ළමයා</string>
+    <string name="voiceover_friendly_girl">මිත්‍රශීලී ගැහැණු ළමයා</string>
+    <string name="voiceover_boy_desc">උණුසුම්, උද්‍යෝගිමත් පිරිමි හඬ</string>
+    <string name="voiceover_girl_desc">පැහැදිලි, මිහිරි කාන්තා හඬ</string>
+    <string name="action_play_boy_voice">පිරිමි හඬ අසන්න</string>
+    <string name="action_play_girl_voice">කාන්තා හඬ අසන්න</string>
+    <string name="action_stop_voice">හඬ නවත්වන්න</string>
+    <string name="cd_play_boy_voice">මිත්‍රශීලී පිරිමි හඬින් අසන්න</string>
+    <string name="cd_play_girl_voice">මිත්‍රශීලී කාන්තා හඬින් අසන්න</string>
+    <string name="action_generate_concept">අදහසක් හදන්න</string>
+    <string name="action_generate_ai">Gemini AI මගින් හදන්න</string>
+    <string name="action_random_idea">අහඹු අදහසක්</string>
+    <string name="ai_powered_note">Firebase AI Logic මගින් Gemini හරහා ආරක්ෂිතව ක්‍රියා කරයි — API key අවශ්‍ය නැත.</string>
+    <string name="ai_generating">Gemini AI ඔබේ පිටපත සහ දර්ශන සකසමින් පවතී…</string>
+
+    <!-- Preview Tab -->
+    <string name="section_video_preview">වීඩියෝ පෙරදසුන</string>
+    <string name="action_play">ධාවනය</string>
+    <string name="action_pause">විරාමය</string>
+    <string name="action_restart">නැවත අරඹන්න</string>
+    <string name="action_export_mp4">MP4 සකසන්න</string>
+    <string name="action_download_mp4">වීඩියෝව බාගන්න</string>
+    <string name="action_open_video">වීඩියෝව අරින්න</string>
+    <string name="action_save_copy">පිටපතක් සුරකින්න</string>
+    <string name="action_download_again">නැවත බාගන්න</string>
+    <string name="download_gallery_hint">එක ක්ලික් එකකින් කෙලින්ම Gallery (Movies/TrendFactory) වෙත සුරකිනු ඇත.</string>
+    <string name="status_saved_to_gallery">Gallery වෙත සුරකින ලදී!</string>
+    <string name="no_video_player_error">මෙම උපාංගයේ වීඩියෝ ප්ලේයරයක් හමු නොවීය.</string>
+    <string name="action_cancel_export">අවලංගු කරන්න</string>
+    <string name="action_share_video">MP4 බෙදාගන්න</string>
+    <string name="action_palette">වර්ණ රටාව</string>
+    <string name="status_ready">ඇනිමේෂන් සූදානම්</string>
+    <string name="status_playing">වීඩියෝව ධාවනය වේ</string>
+    <string name="status_paused">විරාමයේ පවතී</string>
+    <string name="status_concept_generated">වීඩියෝ අදහස සාදන ලදී!</string>
+    <string name="status_ai_generated">Gemini පිටපත සහ දර්ශන සූදානම්!</string>
+    <string name="status_exporting_progress">MP4 සකසමින් පවතී… %1$d%%</string>
+    <string name="status_export_done">MP4 සූදානම්! සුරකින්න හෝ බෙදාගන්න.</string>
+    <string name="status_export_cancelled">MP4 සැකසීම අවලංගු කරන ලදී.</string>
+    <string name="cd_video_canvas">ඇනිමේෂන් වීඩියෝ පෙරදසුන් තිරය</string>
+    <string name="cd_play_pause">වීඩියෝ ධාවනය හෝ විරාමය</string>
+    <string name="cd_restart">මුල සිට නැවත ධාවනය කරන්න</string>
+    <string name="cd_change_palette">චරිත වර්ණ රටාව මාරු කරන්න</string>
+    <string name="cd_studio_banner">දෛනික ට්‍රෙන්ඩ් වීඩියෝ ස්ටුඩියෝ බැනරය</string>
+
+    <!-- Script Tab -->
+    <string name="subtab_voiceover">හඬකැවීම් පිටපත</string>
+    <string name="subtab_storyboard">දර්ශන සැලැස්ම</string>
+    <string name="label_script_editor">සංස්කරණය කළ හැකි පිටපත</string>
+    <string name="hint_script_editor">අදහසක් හදන්න හෝ Gemini AI මගින් පිටපතක් ලියවාගන්න…</string>
+    <string name="action_template_script">ඉක්මන් පිටපත</string>
+    <string name="action_ai_rewrite">AI මගින් වැඩි දියුණු කරන්න</string>
+    <string name="action_copy_script">පිටපත් කරන්න</string>
+    <string name="action_save_txt">TXT සුරකින්න</string>
+    <string name="action_save_srt">SRT සුරකින්න</string>
+    <string name="action_share_txt">TXT බෙදාගන්න</string>
+    <string name="action_share_srt">SRT බෙදාගන්න</string>
+    <string name="empty_storyboard_title">තවම දර්ශන සැලැස්මක් නැත</string>
+    <string name="empty_storyboard_tip">දර්ශනයෙන් දර්ශනය සැලැස්මක් සෑදීමට අදහසක් හදන්න හෝ Gemini AI භාවිතා කරන්න.</string>
+    <string name="script_copied">පිටපත ක්ලිප්බෝඩ් එකට පිටපත් කරන ලදී</string>
+    <string name="file_saved">සාර්ථකව සුරකින ලදී</string>
+    <string name="file_save_failed">ගොනුව සුරැකිය නොහැක: %1$s</string>
+    <string name="share_video_title">ට්‍රෙන්ඩ් වීඩියෝව බෙදාගන්න (MP4)</string>
+    <string name="share_script_title">හඬකැවීම් පිටපත බෙදාගන්න</string>
+    <string name="share_srt_title">SRT උපසිරැසි බෙදාගන්න</string>
+    <string name="no_browser_error">මෙම සබැඳිය විවෘත කිරීමට ඇප් එකක් හමු නොවීය.</string>
+    <string name="action_retry">නැවත උත්සාහ කරන්න</string>
+    <string name="action_dismiss">වසන්න</string>
+    <string name="scene_label">දර්ශනය %1$d</string>
+    <string name="visual_label">දෘශ්‍යය</string>
+
+    <!-- Trends Tab -->
+    <string name="section_trend_research">ට්‍රෙන්ඩින් සෙවුම</string>
+    <string name="hint_search_trend">ට්‍රෙන්ඩින් මාතෘකාවක් සොයන්න</string>
+    <string name="action_youtube_search">YouTube සෙවුම</string>
+    <string name="action_news_search">Google පුවත්</string>
+    <string name="section_daily_ideas">දෛනික අදහස් බැංකුව</string>
+    <string name="action_use_topic">මෙම මාතෘකාව ගන්න</string>
+    <string name="cd_search_icon">ට්‍රෙන්ඩින් මාතෘකා සොයන්න</string>
+    <string name="cd_open_external">බ්‍රවුසරයේ හෝ ඇප් එකේ විවෘත වේ</string>
+    <string name="cd_refresh_idea">අහඹු අදහසක් තෝරන්න</string>
+    <string name="cd_sparkles">AI නිර්මාණය</string>
+    <string name="cd_scene_badge">දර්ශන සලකුණ</string>
+
+    <!-- Auto Schedule Tab -->
+    <string name="tab_auto">ස්වයංක්‍රීය</string>
+    <string name="section_auto_schedule">ස්වයංක්‍රීය වීඩියෝ සැලසුම්කරුවා</string>
+    <string name="auto_schedule_subtitle">සෑම දිනකම වීඩියෝ ඉබේම හදා Gallery (Movies/TrendFactory) වෙත සුරකින්න</string>
+    <string name="auto_schedule_active">සැලසුම ක්‍රියාත්මකයි</string>
+    <string name="auto_schedule_paused">සැලසුම නවතා ඇත</string>
+    <string name="auto_schedule_slots_title">දෛනික වේලාවන්</string>
+    <string name="auto_schedule_slots_hint">වේලාව වෙනස් කිරීමට ටැප් කරන්න. එක් එක් වේලාවට ස්වයංක්‍රීයව ක්‍රියා කරයි.</string>
+    <string name="auto_schedule_presets_title">ස්වයංක්‍රීය වීඩියෝ සැකසුම්</string>
+    <string name="auto_schedule_history_title">සුරකින ලද ඉතිහාසය</string>
+    <string name="auto_schedule_run_now">දැන්ම හදා සුරකින්න</string>
+    <string name="auto_schedule_running">Gallery සඳහා වීඩියෝව සකසමින් පවතී…</string>
+    <string name="auto_schedule_category_rotate">වර්ග ස්වයංක්‍රීයව මාරු කරන්න</string>
+    <string name="auto_schedule_source_ai">Gemini AI + විකල්පය</string>
+    <string name="auto_schedule_source_template">ඉක්මන් ආකෘතිය</string>
+    <string name="auto_schedule_voice_alternate">පිරිමි හා කාන්තා හඬ මාරුවෙන්</string>
+    <string name="auto_schedule_empty_history">තවම ස්වයංක්‍රීයව සුරකින ලද වීඩියෝ නැත. සැලසුමක් ක්‍රියාත්මක කරන්න හෝ දැන්ම හදන්න.</string>
+    <string name="auto_schedule_clear_history">මකන්න</string>
+    <string name="auto_schedule_notif_title">සුරැකි දැනුම්දීම් අනුමත කරන්න</string>
+    <string name="auto_schedule_notif_desc">සෑම වීඩියෝවක්ම Gallery වෙත සුරැකුණු විට දැනුම්දීමක් ලබාගන්න.</string>
+    <string name="auto_schedule_notif_allow">අනුමත කරන්න</string>
+    <string name="auto_notif_channel_name">ස්වයංක්‍රීය වීඩියෝ සුරකින ලදී</string>
+    <string name="auto_notif_channel_desc">සැලසුම් කළ Trend Factory වීඩියෝ Gallery වෙත සුරැකුණු විට දැනුම්දීම්</string>
+    <string name="auto_notif_saved_title">වීඩියෝව Gallery වෙත සුරකින ලදී</string>
+    <string name="auto_notif_failed_title">ස්වයංක්‍රීය වීඩියෝව අසාර්ථක විය</string>
+    <string name="cd_toggle_slot">සැලසුම් කළ වේලාව ක්‍රියාත්මක හෝ අක්‍රිය කරන්න</string>
+
+    <!-- Daily Fresh Variations & Live Trends -->
+    <string name="daily_fresh_mix">අද අලුත් පෙනුම</string>
+    <string name="action_shuffle_look">පෙනුම මාරු</string>
+    <string name="label_backdrop_theme">පසුබිම</string>
+    <string name="label_stage_layout">සැකැස්ම</string>
+    <string name="section_todays_live_trends">අද සජීවී ට්‍රෙන්ඩ්</string>
+    <string name="action_refresh_trends">අලුත් කරන්න</string>
+    <string name="auto_variety_mode_title">දෛනික විවිධත්ව ක්‍රමය</string>
+    <string name="auto_variety_mode_desc">සෑම වාරයකදීම අලුත් පසුබිමක්, සැකැස්මක්, වර්ණ සහ භාවිතා නොකළ මාතෘකාවක්</string>
+    <string name="cd_shuffle_look">විලාසය, පසුබිම, සැකැස්ම සහ වර්ණ මාරු කරන්න</string>
+    <string name="cd_refresh_trends">අද සජීවී ට්‍රෙන්ඩින් මාතෘකා අලුත් කරන්න</string>
+
+    <!-- Settings & Background Themes -->
+    <string name="settings_title">සැකසුම්</string>
+    <string name="settings_subtitle">ඇප් භාෂාව සහ පසුබිම් වර්ග වෙනස් කරන්න</string>
+    <string name="settings_language_section">ඇප් භාෂාව</string>
+    <string name="settings_language_desc">මෙනු, බොත්තම් සහ නම් English සහ සිංහල අතර මාරු කරන්න</string>
+    <string name="settings_video_script_lang_section">පෙරනිමි වීඩියෝ භාෂාව</string>
+    <string name="settings_video_script_lang_desc">පිටපත් සහ හඬකැවීම් සඳහා භාවිතා කරන භාෂාව</string>
+    <string name="settings_app_background_section">ඇප් පසුබිම් වර්ගය</string>
+    <string name="settings_app_background_desc">මුළු ඇප් එකේම පසුබිම් වර්ණය සහ තේමාව තෝරන්න</string>
+    <string name="settings_video_backdrop_section">වීඩියෝ පසුබිම් වර්ගය</string>
+    <string name="settings_video_backdrop_desc">වීඩියෝ පෙරදසුන සහ MP4 සඳහා ඇනිමේෂන් පසුබිමක් තෝරන්න</string>
+    <string name="settings_applied_language">භාෂාව වෙනස් කරන ලදී</string>
+    <string name="settings_applied_background">පසුබිම් වර්ගය වෙනස් කරන ලදී</string>
+    <string name="cd_open_settings">සැකසුම් විවෘත කරන්න</string>
+    <string name="cd_back">ආපසු යන්න</string>
+    <string name="lang_english_label">English (ඉංග්‍රීසි)</string>
+    <string name="lang_sinhala_label">සිංහල (Sinhala)</string>
+    <string name="bg_midnight_studio">මධ්‍යම රාත්‍රී ස්ටුඩියෝ</string>
+    <string name="bg_obsidian_oled">තද කළු OLED</string>
+    <string name="bg_sunset_plum">හිරු බැසීමේ දම්</string>
+    <string name="bg_emerald_forest">මරකත කොළ</string>
+    <string name="bg_royal_crimson">රාජකීය රතු</string>
+    <string name="bg_soft_daylight">ආලෝක දිවා තේමාව</string>
+    <string name="settings_auto_theme_title">වීඩියෝ තේමා ස්වයංක්‍රීයව මාරු කරන්න</string>
+    <string name="settings_auto_theme_desc">සෑම දර්ශනයකදීම සහ අලුත් වීඩියෝවකදීම වර්ණ, පසුබිම සහ සැකැස්ම ඉබේම මාරු වේ</string>
+    <string name="cd_toggle_auto_theme">වීඩියෝ තේමා ස්වයංක්‍රීයව මාරු කිරීම ක්‍රියාත්මක හෝ අක්‍රිය කරන්න</string>
+
+    <!-- Custom Video Studio (Separate JS / Script & Voiceover Builder) -->
+    <string name="custom_studio_entry_title">වෙනම වීඩියෝ සාදන්නා</string>
+    <string name="custom_studio_entry_desc">ඔබේම JavaScript / පිටපතක් සහ වෙනම හඬකැවීම් ශ්‍රව්‍ය ගොනුවක් දී වීඩියෝවක් හදන්න</string>
+    <string name="custom_studio_open">අරින්න</string>
+    <string name="custom_studio_title">වෙනම වීඩියෝ ස්ටුඩියෝව</string>
+    <string name="custom_studio_subtitle">ඔබේම JS/පිටපත සහ හඬකැවීම එක්ක වෙනම වීඩියෝවක් හදන්න</string>
+    <string name="custom_script_card_title">පිටපත / JavaScript</string>
+    <string name="custom_script_card_desc">.js, .json, .txt, හෝ .srt ගොනුවක් ආයාත කරන්න හෝ පේස්ට් කරන්න</string>
+    <string name="custom_script_hint">සාමාන්‍ය පේළි, JSON, SRT, හෝ JavaScript (export default { title, scenes }) මෙහි දමන්න…</string>
+    <string name="custom_action_import_script">ගොනුව ගන්න</string>
+    <string name="custom_action_load_sample">JS ආදර්ශය</string>
+    <string name="custom_action_export_js">.js සුරකින්න</string>
+    <string name="custom_voiceover_card_title">වෙනම හඬකැවීම් ශ්‍රව්‍ය ගොනුව</string>
+    <string name="custom_voiceover_card_desc">MP3, M4A, AAC, හෝ WAV ගොනුවක් තෝරන්න — MP4 වීඩියෝවට කෙලින්ම එකතු වේ</string>
+    <string name="custom_action_pick_audio">ශ්‍රව්‍ය තෝරන්න</string>
+    <string name="custom_action_remove_audio">ඉවත් කරන්න</string>
+    <string name="custom_action_play_audio">අසන්න</string>
+    <string name="custom_action_stop_audio">නවත්වන්න</string>
+    <string name="custom_no_audio_selected">වෙනම ශ්‍රව්‍ය ගොනුවක් තෝරා නැත (පිරිමි/කාන්තා හඬ භාවිතා වේ)</string>
+    <string name="custom_action_build_preview">හදා බලන්න</string>
+    <string name="custom_action_build_export">හදා MP4 සුරකින්න</string>
+    <string name="custom_status_script_imported">පිටපත ලබාගන්නා ලදී (%1$s • දර්ශන %2$d)</string>
+    <string name="custom_status_audio_attached">හඬකැවීම් ගොනුව එකතු කරන ලදී: %1$s</string>
+    <string name="custom_status_audio_muxed">ඔබේ හඬකැවීම සමඟ Gallery වෙත සුරකින ලදී!</string>
+    <string name="share_js_title">JavaScript වීඩියෝ පිටපත බෙදාගන්න (.js)</string>
+
+    <!-- Video Nouns / Elements -->
+    <string name="nouns_card_title">වීඩියෝ Nouns එකතු කරන්න</string>
+    <string name="nouns_card_subtitle">වීඩියෝවේ සහ පිටපතේ තිබිය යුතු දේවල්, තේමා හෝ අංග මෙහි දමන්න</string>
+    <string name="nouns_input_hint">උදා: AI Robot, වැස්ස, කෝපි, හදවත්…</string>
+    <string name="nouns_action_add">දමන්න</string>
+    <string name="nouns_action_clear">මකන්න</string>
+    <string name="nouns_added_label">වීඩියෝවට එකතු කර ඇති දේවල්:</string>
+    <string name="nouns_empty_hint">ඉඟිය: කොමාවකින් වෙන් කර එකක් හෝ කිහිපයක් ටයිප් කරන්න, නැත්නම් පහතින් තෝරන්න.</string>
+    <string name="nouns_suggestions_label">%1$s සඳහා ඉක්මන් අදහස්:</string>
+    <string name="cd_add_noun">වීඩියෝවට noun එකක් එකතු කරන්න</string>
+    <string name="cd_remove_noun">වීඩියෝවෙන් %1$s ඉවත් කරන්න</string>
+    <string name="nouns_auto_title">ස්වයංක්‍රීය Nouns</string>
+    <string name="nouns_auto_desc">සෑම වීඩියෝවකදීම මාතෘකාව සහ වර්ගය අනුව nouns ඉබේම යාවත්කාලීන වේ</string>
+    <string name="nouns_action_auto_fill">ස්වයං</string>
+    <string name="cd_auto_fill_nouns">මෙම වීඩියෝව සඳහා nouns ස්වයංක්‍රීයව සාදන්න</string>
+</resources>

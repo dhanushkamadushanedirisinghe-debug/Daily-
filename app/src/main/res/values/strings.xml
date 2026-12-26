@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">Trend Factory</string>
+    <string name="app_tagline">Create New Videos Every Day</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_create">Create</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_script">Script</string>
+    <string name="tab_trends">Trends</string>
+
+    <!-- Create Tab -->
+    <string name="studio_badge">DAILY STUDIO</string>
+    <string name="section_video_settings">Video Settings</string>
+    <string name="label_category">Category</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_language">Language</string>
+    <string name="label_topic">Video Topic</string>
+    <string name="hint_topic">Enter your video topic or tap Random Idea</string>
+    <string name="label_animation_style">Animation Style</string>
+    <string name="label_video_size">Video Size / Platform</string>
+    <string name="label_voiceover_host">Voiceover Host</string>
+    <string name="voiceover_friendly_boy">Friendly Boy</string>
+    <string name="voiceover_friendly_girl">Friendly Girl</string>
+    <string name="voiceover_boy_desc">Warm upbeat male tone</string>
+    <string name="voiceover_girl_desc">Bright warm female tone</string>
+    <string name="action_play_boy_voice">Play Boy Voice</string>
+    <string name="action_play_girl_voice">Play Girl Voice</string>
+    <string name="action_stop_voice">Stop Voice</string>
+    <string name="cd_play_boy_voice">Play with Friendly Boy voiceover</string>
+    <string name="cd_play_girl_voice">Play with Friendly Girl voiceover</string>
+    <string name="action_generate_concept">Generate Concept</string>
+    <string name="action_generate_ai">Generate with Gemini AI</string>
+    <string name="action_random_idea">Random Idea</string>
+    <string name="ai_powered_note">Powered securely by Gemini via Firebase AI Logic — no API key needed.</string>
+    <string name="ai_generating">Gemini AI is crafting your script &amp; scenes…</string>
+
+    <!-- Preview Tab -->
+    <string name="section_video_preview">Video Preview</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_export_mp4">Export MP4</string>
+    <string name="action_download_mp4">Download Video</string>
+    <string name="action_open_video">Open Video</string>
+    <string name="action_save_copy">Save Copy</string>
+    <string name="action_download_again">Re-download</string>
+    <string name="download_gallery_hint">Saves straight to Gallery (Movies/TrendFactory) in one tap.</string>
+    <string name="status_saved_to_gallery">Saved to Gallery!</string>
+    <string name="no_video_player_error">No video player found on this device.</string>
+    <string name="action_cancel_export">Cancel</string>
+    <string name="action_share_video">Share MP4</string>
+    <string name="action_palette">Palette</string>
+    <string name="status_ready">Ready to animate</string>
+    <string name="status_playing">Animation playing</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_concept_generated">Video concept generated!</string>
+    <string name="status_ai_generated">Gemini script &amp; storyboard ready!</string>
+    <string name="status_exporting_progress">Rendering MP4… %1$d%%</string>
+    <string name="status_export_done">MP4 exported! Ready to save or share.</string>
+    <string name="status_export_cancelled">MP4 export cancelled.</string>
+    <string name="cd_video_canvas">Animated vertical 9:16 video preview canvas</string>
+    <string name="cd_play_pause">Toggle animation playback</string>
+    <string name="cd_restart">Restart animation from beginning</string>
+    <string name="cd_change_palette">Cycle character color palette</string>
+    <string name="cd_studio_banner">Daily Trend Video Factory studio banner</string>
+
+    <!-- Script Tab -->
+    <string name="subtab_voiceover">Voiceover Script</string>
+    <string name="subtab_storyboard">Storyboard</string>
+    <string name="label_script_editor">Editable Narration Script</string>
+    <string name="hint_script_editor">Generate a concept or ask Gemini AI to write your script…</string>
+    <string name="action_template_script">Quick Script</string>
+    <string name="action_ai_rewrite">Enhance with AI</string>
+    <string name="action_copy_script">Copy</string>
+    <string name="action_save_txt">Save TXT</string>
+    <string name="action_save_srt">Save SRT</string>
+    <string name="action_share_txt">Share TXT</string>
+    <string name="action_share_srt">Share SRT</string>
+    <string name="empty_storyboard_title">No storyboard scenes yet</string>
+    <string name="empty_storyboard_tip">Generate a concept or use Gemini AI to build a scene-by-scene visual plan.</string>
+    <string name="script_copied">Script copied to clipboard</string>
+    <string name="file_saved">Saved successfully</string>
+    <string name="file_save_failed">Could not save file: %1$s</string>
+    <string name="share_video_title">Share Trend Video (MP4)</string>
+    <string name="share_script_title">Share Voiceover Script</string>
+    <string name="share_srt_title">Share SRT Subtitles</string>
+    <string name="no_browser_error">No app available to open this link.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="scene_label">SCENE %1$d</string>
+    <string name="visual_label">Visual</string>
+
+    <!-- Trends Tab -->
+    <string name="section_trend_research">Trending Research</string>
+    <string name="hint_search_trend">Search trending topic</string>
+    <string name="action_youtube_search">YouTube Search</string>
+    <string name="action_news_search">Google News</string>
+    <string name="section_daily_ideas">Daily Idea Bank</string>
+    <string name="action_use_topic">Use Topic</string>
+    <string name="cd_search_icon">Search trending topics</string>
+    <string name="cd_open_external">Opens in browser or app</string>
+    <string name="cd_refresh_idea">Pick a random idea</string>
+    <string name="cd_sparkles">AI generated</string>
+    <string name="cd_scene_badge">Storyboard scene indicator</string>
+
+    <!-- Auto Schedule Tab -->
+    <string name="tab_auto">Auto</string>
+    <string name="section_auto_schedule">Auto Video Scheduler</string>
+    <string name="auto_schedule_subtitle">Automatically create videos and save straight to Gallery (Movies/TrendFactory)</string>
+    <string name="auto_schedule_active">Schedule Active</string>
+    <string name="auto_schedule_paused">Schedule Paused</string>
+    <string name="auto_schedule_slots_title">Daily Time Slots</string>
+    <string name="auto_schedule_slots_hint">Tap a time to adjust. Runs near each scheduled slot automatically.</string>
+    <string name="auto_schedule_presets_title">Auto Video Settings</string>
+    <string name="auto_schedule_history_title">Saved History</string>
+    <string name="auto_schedule_run_now">Generate &amp; Save Now</string>
+    <string name="auto_schedule_running">Generating video for Gallery…</string>
+    <string name="auto_schedule_category_rotate">Auto Rotate Categories</string>
+    <string name="auto_schedule_source_ai">Gemini AI + Fallback</string>
+    <string name="auto_schedule_source_template">Fast Template</string>
+    <string name="auto_schedule_voice_alternate">Alternate Boy &amp; Girl</string>
+    <string name="auto_schedule_empty_history">No auto-saved videos yet. Turn on a schedule or tap Generate &amp; Save Now.</string>
+    <string name="auto_schedule_clear_history">Clear</string>
+    <string name="auto_schedule_notif_title">Allow Saved Alerts</string>
+    <string name="auto_schedule_notif_desc">Get notified when each scheduled video is saved to your Gallery.</string>
+    <string name="auto_schedule_notif_allow">Allow</string>
+    <string name="auto_notif_channel_name">Auto Video Saved</string>
+    <string name="auto_notif_channel_desc">Alerts when scheduled Trend Factory videos finish saving to Gallery</string>
+    <string name="auto_notif_saved_title">Video saved to Gallery</string>
+    <string name="auto_notif_failed_title">Auto video failed</string>
+    <string name="cd_toggle_slot">Toggle scheduled time slot</string>
+
+    <!-- Daily Fresh Variations & Live Trends -->
+    <string name="daily_fresh_mix">Today\'s Fresh Mix</string>
+    <string name="action_shuffle_look">Shuffle Look</string>
+    <string name="label_backdrop_theme">Backdrop</string>
+    <string name="label_stage_layout">Layout</string>
+    <string name="section_todays_live_trends">Today\'s Live Trends</string>
+    <string name="action_refresh_trends">Refresh</string>
+    <string name="auto_variety_mode_title">Daily Variety Mode</string>
+    <string name="auto_variety_mode_desc">New backdrop, layout, colors, story angle &amp; unused live trend topic on every run</string>
+    <string name="cd_shuffle_look">Shuffle visual style, backdrop, layout and colors</string>
+    <string name="cd_refresh_trends">Refresh today\'s live trending topics</string>
+
+    <!-- Settings & Background Themes -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Customize app language and visual backgrounds</string>
+    <string name="settings_language_section">App Language</string>
+    <string name="settings_language_desc">Switch menus, buttons, and labels between English and Sinhala</string>
+    <string name="settings_video_script_lang_section">Default Video Language</string>
+    <string name="settings_video_script_lang_desc">Language used for generated scripts and voiceovers</string>
+    <string name="settings_app_background_section">App Background Theme</string>
+    <string name="settings_app_background_desc">Choose the look and mood for the entire studio app</string>
+    <string name="settings_video_backdrop_section">Video Background Style</string>
+    <string name="settings_video_backdrop_desc">Pick an animated backdrop for your current video preview &amp; MP4</string>
+    <string name="settings_applied_language">Language updated</string>
+    <string name="settings_applied_background">Background theme updated</string>
+    <string name="cd_open_settings">Open Settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="lang_english_label">English</string>
+    <string name="lang_sinhala_label">සිංහල (Sinhala)</string>
+    <string name="bg_midnight_studio">Midnight Studio</string>
+    <string name="bg_obsidian_oled">Pure Black</string>
+    <string name="bg_sunset_plum">Sunset Plum</string>
+    <string name="bg_emerald_forest">Emerald Night</string>
+    <string name="bg_royal_crimson">Royal Crimson</string>
+    <string name="bg_soft_daylight">Soft Daylight</string>
+    <string name="settings_auto_theme_title">Auto-Change Video Themes</string>
+    <string name="settings_auto_theme_desc">Automatically switch colors, backdrop &amp; layout on every scene and new video</string>
+    <string name="cd_toggle_auto_theme">Toggle automatic video theme switching</string>
+
+    <!-- Custom Video Studio (Separate JS / Script & Voiceover Builder) -->
+    <string name="custom_studio_entry_title">Custom Video Builder</string>
+    <string name="custom_studio_entry_desc">Build a video separately with your own JavaScript / script file and custom voiceover audio</string>
+    <string name="custom_studio_open">Open Studio</string>
+    <string name="custom_studio_title">Custom Video Studio</string>
+    <string name="custom_studio_subtitle">Create a standalone video with custom JS/script and voiceover</string>
+    <string name="custom_script_card_title">Custom Script / JavaScript</string>
+    <string name="custom_script_card_desc">Paste or import .js, .json, .txt, or .srt script data</string>
+    <string name="custom_script_hint">Paste plain lines, JSON, SRT, or JavaScript (export default { title, scenes })…</string>
+    <string name="custom_action_import_script">Import File</string>
+    <string name="custom_action_load_sample">JS Sample</string>
+    <string name="custom_action_export_js">Export .js</string>
+    <string name="custom_voiceover_card_title">Custom Voiceover Audio</string>
+    <string name="custom_voiceover_card_desc">Pick your own MP3, M4A, AAC, or WAV file — muxed right into the MP4</string>
+    <string name="custom_action_pick_audio">Pick Audio</string>
+    <string name="custom_action_remove_audio">Remove</string>
+    <string name="custom_action_play_audio">Play Audio</string>
+    <string name="custom_action_stop_audio">Stop Audio</string>
+    <string name="custom_no_audio_selected">No custom audio file selected (using built-in Boy/Girl voice)</string>
+    <string name="custom_action_build_preview">Build &amp; Preview</string>
+    <string name="custom_action_build_export">Build &amp; Save MP4</string>
+    <string name="custom_status_script_imported">Script loaded (%1$s • %2$d scenes)</string>
+    <string name="custom_status_audio_attached">Voiceover audio attached: %1$s</string>
+    <string name="custom_status_audio_muxed">Saved to Gallery with custom voiceover audio!</string>
+    <string name="share_js_title">Share JavaScript Video Script (.js)</string>
+
+    <!-- Video Nouns / Elements -->
+    <string name="nouns_card_title">Add Video Nouns</string>
+    <string name="nouns_card_subtitle">Choose objects, themes, or elements to show in your video &amp; script</string>
+    <string name="nouns_input_hint">e.g. AI Robot, Rain, Coffee, Hearts…</string>
+    <string name="nouns_action_add">Add</string>
+    <string name="nouns_action_clear">Clear</string>
+    <string name="nouns_added_label">Included in your video:</string>
+    <string name="nouns_empty_hint">Tip: Type one or multiple nouns separated by commas, or tap a suggestion below.</string>
+    <string name="nouns_suggestions_label">Quick ideas for %1$s:</string>
+    <string name="cd_add_noun">Add noun to video</string>
+    <string name="cd_remove_noun">Remove %1$s from video</string>
+    <string name="nouns_auto_title">Auto Nouns</string>
+    <string name="nouns_auto_desc">Automatically update nouns from your topic &amp; category on every video</string>
+    <string name="nouns_action_auto_fill">Auto</string>
+    <string name="cd_auto_fill_nouns">Automatically generate nouns for this video</string>
+</resources>
